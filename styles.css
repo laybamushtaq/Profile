@@ -50,8 +50,6 @@ h1 span, h2 span { color: #758c5d; }
 .portrait-frame { position: relative; z-index: 1; width: 100%; aspect-ratio: .91; overflow: hidden; background: #e7e8df; border-radius: 44% 44% 9px 9px; }
 .portrait-frame::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 65%, rgba(19, 28, 22, .15)); pointer-events: none; }
 .portrait-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center 42%; display: block; }
-.portrait-caption { position: absolute; z-index: 2; right: -17px; bottom: 30px; max-width: 235px; display: flex; gap: 12px; align-items: center; background: var(--white); border: 1px solid #eceee8; box-shadow: 0 12px 40px #1c241414; padding: 14px 17px; font-size: 10px; line-height: 1.5; font-weight: 600; }
-.caption-line { width: 20px; height: 2px; background: #8ca66d; flex: 0 0 auto; }
 .hero-orbit { position: absolute; top: -25px; right: -32px; width: 84px; height: 84px; border: 1px solid #d2dbc9; color: #789260; border-radius: 50%; display: grid; place-items: center; font: 600 15px var(--display); transform: rotate(12deg); }
 .scroll-cue { position: absolute; left: 0; bottom: 35px; display: flex; align-items: center; gap: 12px; text-transform: uppercase; letter-spacing: .12em; color: #869084; font-size: 9px; font-weight: 700; }
 .scroll-line { display: inline-block; width: 38px; height: 1px; background: #aeb7aa; }
@@ -165,7 +163,6 @@ h2 { font-size: clamp(35px, 4.5vw, 55px); line-height: 1.14; letter-spacing: -.0
   .social-links { margin-top: 33px; }
   .scroll-cue { bottom: 28px; }
   .hero-orbit { right: -20px; width: 68px; height: 68px; }
-  .portrait-caption { right: -16px; bottom: 18px; }
   .section { padding-top: 85px; padding-bottom: 85px; }
   .about-section { grid-template-columns: 1fr; gap: 7px; }
   .about-content { padding-top: 15px; }
